@@ -1,0 +1,257 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aladdin's Cybersecurity Academy</title>
+    <meta name="description" content="Free Academy in Cybersecurity Engineering and Network Engineering. Learn how to succeed at work, in backend, and frontend development.">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #f1f5f9;
+        }
+        .hero {
+            background: linear-gradient(rgba(15,23,42,0.8), rgba(30,41,59,0.8)), url('https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            padding: 5rem 0 3rem 0;
+            text-align: center;
+            color: #f1f5f9;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            color: #38bdf8;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 8px #0f172a;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            color: #e0e7ef;
+            margin-bottom: 2rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            margin-bottom: 2.5rem;
+            background: #1e293b;
+            border-radius: 12px;
+            box-shadow: 0 2px 16px rgba(30,41,59,0.25);
+            padding: 2.5rem;
+        }
+        h2 {
+            color: #38bdf8;
+            margin-top: 0;
+            font-size: 2rem;
+        }
+        .about-me {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+        }
+        .about-me img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            object-fit: cover;
+            box-shadow: 0 2px 8px #0f172a;
+        }
+        .about-details {
+            flex: 1;
+        }
+        .skills {
+            margin-top: 1.2rem;
+        }
+        .skills span {
+            display: inline-block;
+            background: #334155;
+            color: #38bdf8;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            margin: 0.2rem 0.4rem 0.2rem 0;
+            font-size: 1rem;
+        }
+        .certs {
+            margin-top: 1rem;
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+        .classes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+        .class-card {
+            background: #334155;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(30,41,59,0.15);
+            padding: 1.5rem;
+            color: #f1f5f9;
+            text-align: left;
+            transition: transform 0.2s;
+        }
+        .class-card:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 4px 16px #38bdf8;
+        }
+        .class-card .icon {
+            font-size: 2rem;
+            color: #38bdf8;
+            margin-bottom: 0.5rem;
+        }
+        .contact {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+        .contact-info {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+        .contact-info a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .contact-info a:hover {
+            color: #0ea5e9;
+        }
+        .contact-form {
+            background: #334155;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(30,41,59,0.10);
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #f1f5f9;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.7rem;
+            margin-bottom: 1rem;
+            border-radius: 6px;
+            border: none;
+            background: #1e293b;
+            color: #f1f5f9;
+            font-size: 1rem;
+        }
+        .contact-form button {
+            background: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 0.7rem 2rem;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .contact-form button:hover {
+            background: #0ea5e9;
+        }
+        @media (max-width: 700px) {
+            .about-me {
+                flex-direction: column;
+                text-align: center;
+            }
+            section {
+                padding: 1rem;
+            }
+            .container {
+                padding: 0 0.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1><i class="fas fa-shield-alt"></i> Aladdin's Cybersecurity Academy</h1>
+        <p>Empowering the world with free, in-depth cybersecurity education.<br>
+        Learn, grow, and protect the digital world together.</p>
+    </div>
+    <div class="container">
+        <section class="about-me">
+            <img src="https://i.imgur.com/8Km9tLL.png" alt="Aladdin Photo">
+            <div class="about-details">
+                <h2>About Me</h2>
+                <p>
+                    Hi, I'm Aladdin! I'm currently pursuing my Master's degree in Cybersecurity Engineering at the University of San Diego (USD).<br>
+                    Professionally, I work as a Network and System Engineer.<br>
+                    My mission is to teach and share cybersecurity knowledge for free, helping others build a safer digital world.
+                </p>
+                <div class="skills">
+                    <strong>Skills:</strong>
+                    <span>Network Security</span>
+                    <span>System Engineering</span>
+                    <span>Penetration Testing</span>
+                    <span>Incident Response</span>
+                    <span>Cloud Security</span>
+                    <span>Linux & Windows</span>
+                </div>
+                <div class="certs">
+                    <strong>Certifications:</strong> (Coming soon)
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2><i class="fas fa-chalkboard-teacher"></i> Classes</h2>
+            <div class="classes-grid">
+                <div class="class-card">
+                    <div class="icon"><i class="fas fa-lock"></i></div>
+                    <h3>Introduction to Cybersecurity</h3>
+                    <p>Coming soon: Learn the basics of cybersecurity, threats, and protection methods.</p>
+                </div>
+                <div class="class-card">
+                    <div class="icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Network Security Fundamentals</h3>
+                    <p>Coming soon: Explore network protocols, firewalls, and secure architectures.</p>
+                </div>
+                <div class="class-card">
+                    <div class="icon"><i class="fas fa-user-secret"></i></div>
+                    <h3>Ethical Hacking & Pen Testing</h3>
+                    <p>Coming soon: Hands-on ethical hacking and penetration testing techniques.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2><i class="fas fa-info-circle"></i> Information</h2>
+            <p>
+                This website is dedicated to providing free, high-quality cybersecurity education. Whether you're a beginner or an experienced professional, you'll find resources, guides, and classes here to help you grow. Stay tuned for in-depth tutorials, video lessons, and downloadable resources.
+            </p>
+        </section>
+        <section>
+            <h2><i class="fas fa-envelope"></i> Contact</h2>
+            <div class="contact">
+                <div class="contact-info">
+                    <a href="mailto:zeedyaladin@gmail.com"><i class="fas fa-envelope"></i> zeedyaladin@gmail.com</a>
+                    <a href="tel:6193566354"><i class="fas fa-phone"></i> 619-356-6354</a>
+                    <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+                <form class="contact-form" action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
